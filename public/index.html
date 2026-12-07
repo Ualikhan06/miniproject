@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English AI Tutor — Бот-репетитор по английскому</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="chat-wrapper">
+    <header class="chat-header">
+      <div class="bot-info">
+        <div class="bot-avatar">🇬🇧</div>
+        <div>
+          <h1>English AI Tutor</h1>
+          <span class="status">Онлайн • Репетитор по английскому языку</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="themeBtn" type="button" class="icon-btn" title="Переключить тему">🌙</button>
+        <button id="clearBtn" type="button" class="clear-btn">Очистить чат</button>
+      </div>
+    </header>
+
+    <div class="quick-prompts">
+      <button type="button" class="chip">Объясни Present Perfect</button>
+      <button type="button" class="chip">Проверь: I goes to school yesterday</button>
+      <button type="button" class="chip">Разница between much и many</button>
+    </div>
+
+    <main id="chatBox" class="chat-box"></main>
+
+    <div id="typingIndicator" class="typing hidden">
+      <span>Репетитор печатает</span>
+      <span class="dots"><i>.</i><i>.</i><i>.</i></span>
+    </div>
+
+    <footer class="chat-footer">
+      <button id="voiceBtn" type="button" class="icon-btn" title="Голосовой ввод">🎤</button>
+      <input
+        id="messageInput"
+        type="text"
+        placeholder="Напишите вопрос по грамматике или фразу на английском..."
+        autocomplete="off"
+      />
+      <button id="sendBtn" type="button" class="send-btn">Отправить</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
